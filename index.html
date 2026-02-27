@@ -34,31 +34,14 @@
             <h3>Want a gaming laptop? 🎮</h3>
             <p>Enjoy 20% off!</p>
             <input type="number" id="budget" class="form-control w-50 mx-auto" placeholder="0.00">
-            <button class="btn btn-warning mt-3" onclick="discount()">Brand & Discount</button>
+            <button class="btn btn-warning mt-3" type="button" onclick="window.location.reload()">Refresh</button>
+            <button class="btn btn-warning mt-3" type="button" onclick="discount()">Brand & Discount</button>
+            <div class="discount-label">Eligible Discount:</div>
+            <div id ="display-discount" class="discount-number mt-3">$0.00</div>
+            <button class="btn btn-warning mt-3" type="button" onclick="getLocations()">Store Locations</button>
+            <div id="hippo"></div>
         </div>
 
-        <div class="row mt-4">
-            <div class="col-md-6">
-                <div class="side-box text-center border border-dark p-3">
-                    <h5>Recommended Brands:</h5>
-                    <p>Acer | Asus | Apple</p>
-                    <div class="discount-label">Eligible Discount:</div>
-                    <div id="display-discount" class="discount-number">0.00</div>
-                </div>
-            </div>
-
-            <div class="col-md-6">
-                <div class="side-box text-center border border-dark p-3">
-                    <h5>Locations:
-                        <ul class="list-unstyled">
-                            <li>DejaTech Glorietta 2 Branch</li>
-                            <li>DejaTech Megamall Branch</li>
-                            <li>DejaTech Opus Branch</li>
-                        </ul>
-                    </h5>
-                </div>
-            </div>
-        </div>
         <!-- Budget Finder Section End -->
 
     </main>
